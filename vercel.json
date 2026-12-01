@@ -1,3 +1,7 @@
 {
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/industries", "destination": "/", "permanent": false },
+    { "source": "/industries/:path*", "destination": "/", "permanent": false }
+  ]
 }

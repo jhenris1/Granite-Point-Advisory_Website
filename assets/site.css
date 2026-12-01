@@ -180,7 +180,7 @@ a{color:#2350F0;text-decoration:none}a:hover{color:#12308F}
 /* ═══════ SHARED FOOTER ═══════ */
 .gp-footer{background:#F5F7FB;border-top:1px solid #E4E9F2}
 .gp-foot-wrap{max-width:1200px;margin:0 auto;padding:72px 32px 40px}
-.gp-foot-grid{display:grid;grid-template-columns:minmax(220px,1.4fr) repeat(4,minmax(150px,1fr));gap:40px}
+.gp-foot-grid{display:grid;grid-template-columns:minmax(220px,1.4fr) repeat(3,minmax(150px,1fr));gap:40px}
 @media (max-width: 1100px){.gp-foot-grid{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}}
 .gp-foot-col{display:flex;flex-direction:column;gap:10px;font-size:14px}
 .gp-foot-col a{color:#0A1630}
